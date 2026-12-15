@@ -7,8 +7,8 @@ import { Button } from "@/components/ui/button";
 const contactLinks = [
   {
     label: "Email",
-    value: "om@omdongonkar.in",
-    href: "mailto:om@omdongonkar.in",
+    value: "om@omdongaonkar.in",
+    href: "mailto:om@omdongaonkar.in",
     icon: Mail,
   },
   {
@@ -79,7 +79,7 @@ export function Contact() {
             </div>
 
             <Button asChild variant="outline" className="font-light">
-              <a href="mailto:om@omdongonkar.in">
+              <a href="mailto:om@omdongaonkar.in">
                 <Mail className="h-4 w-4 mr-2" />
                 Send me an email
               </a>
