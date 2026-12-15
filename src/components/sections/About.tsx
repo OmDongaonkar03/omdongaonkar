@@ -73,15 +73,17 @@ export function About() {
           <div className="grid md:grid-cols-3 gap-12">
             <div className="md:col-span-2 space-y-6">
               <p className="text-lg md:text-xl font-light leading-relaxed text-foreground">
-                I build tools that solve real problems and hold up under real
-                load. My projects aren't demos - Micrologs handles 2.5M
-                pageviews/day on a single node, Openlet shipped in a weekend
-                and is live with real users.
+                I build and run production software end to end. That's 20+
+                platforms so far: a competitive typing game, salon, clinic, gym
+                and hostel platforms, a college ERP, a bug bounty platform, and
+                the control plane that monitors them all.
               </p>
               <p className="text-base text-muted-foreground font-light leading-relaxed">
-                Backend-first, but I own the full stack end to end. I think
-                about performance before it becomes a problem, and security
-                before someone finds the gap.
+                Backend-first, full stack end to end. I care about what demos
+                skip: auth, RBAC, audit trails, DPDP compliance, CI and SEO. I
+                also lead client meetings, split work across developers, and
+                teach. On my own, Micrologs handles 2.5M pageviews/day on a
+                single node and Openlet shipped in a weekend.
               </p>
               <p className="text-base text-muted-foreground font-light leading-relaxed">
                 Open to the right opportunity - preferably one where the

@@ -52,7 +52,7 @@ export function Hero() {
             variants={itemVariants}
             className="text-xl md:text-2xl text-muted-foreground font-light mb-8"
           >
-            Software Developer · DevTools & AI Products
+            Full-Stack Engineer · Production Platforms & Security
           </motion.p>
 
           <motion.p

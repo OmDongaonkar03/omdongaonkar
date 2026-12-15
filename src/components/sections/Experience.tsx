@@ -1,7 +1,40 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { Building2, Calendar } from "lucide-react";
+import { Building2, Calendar, ExternalLink } from "lucide-react";
+
+const platforms = [
+  {
+    name: "TypeClash",
+    url: "https://typeclash.in",
+    desc: "Competitive typing platform with ranked, multiplayer and levels modes",
+  },
+  {
+    name: "GetMySaloon",
+    url: "https://getmysaloon.com",
+    desc: "Free salon queue, booking and billing platform",
+  },
+  {
+    name: "Doc24",
+    url: "https://doc24.in",
+    desc: "Doctor discovery and clinic appointment booking",
+  },
+  {
+    name: "GymNow",
+    url: "https://gymnow.in",
+    desc: "Free gym management platform for owners and managers",
+  },
+  {
+    name: "Hostel24",
+    url: "https://hostel24.in",
+    desc: "Hostel management platform with a public hostel directory",
+  },
+  {
+    name: "Bug Bounty",
+    url: "https://bugbountys.com",
+    desc: "Bug bounty platform for companies and security researchers",
+  },
+];
 
 const experiences = [
   {
@@ -9,13 +42,14 @@ const experiences = [
     company: "Versatile Technology",
     location: "Chhatrapati Sambhajinagar, Maharashtra",
     period: "November 2025 - Present",
+    showPlatforms: true,
     highlights: [
-      "Optimized application performance by 25-30% through API endpoint refactoring, transitioning from HTML to JSON responses, and implementing CSS/JS minification strategies",
-      "Enhanced database query performance by implementing indexing and normalization rules, significantly reducing response times",
-      "Secured applications against OWASP Top 10 vulnerabilities and other security threats while maintaining optimal performance levels",
-      "Implemented multi-layer encryption processes to protect confidential data and built robust firewalls for enhanced application security",
-      "Led technical training sessions for 5+ interns, covering full-stack development best practices and modern coding standards",
-      "Collaborated with cross-functional teams to design, develop, and deploy scalable web applications",
+      "Own 20+ production platforms: TypeClash, GetMySaloon, Doc24, GymNow, Hostel24, a college ERP, a bug bounty platform, and an attendance suite with an NFC desktop scanner (Tauri, Rust)",
+      "Architected and shipped GymNow from zero in under four weeks: memberships, POS, payroll, QR attendance, PWA push, Hindi/Marathi, SEO-indexed directories",
+      "Built Versatile Hub, the central admin control plane: RBAC, audit and error logs, uptime alerts, TOTP 2FA, plus an in-house cron runner and mail API",
+      "Shipped DPDP compliance across 5 products; triaged and fixed dozens of researcher-reported vulnerabilities",
+      "Ran SEO, GEO and AEO across 8+ sites: structured data, prerendering, sitemaps, llms.txt",
+      "Led client meetings and on-site presentations, distributed work across developers, and mentored 5+ interns",
     ],
   },
   {
@@ -83,6 +117,27 @@ export function Experience() {
                         </li>
                       ))}
                     </ul>
+                    {"showPlatforms" in exp && exp.showPlatforms && (
+                      <div className="mt-6 grid sm:grid-cols-2 gap-3">
+                        {platforms.map((p) => (
+                          <a
+                            key={p.name}
+                            href={p.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="group rounded-lg border border-border/50 p-3 hover:border-foreground/20 transition-colors"
+                          >
+                            <span className="flex items-center gap-1.5 text-sm font-normal">
+                              {p.name}
+                              <ExternalLink className="h-3 w-3 text-muted-foreground group-hover:text-foreground transition-colors" />
+                            </span>
+                            <span className="block text-xs text-muted-foreground font-light mt-0.5">
+                              {p.desc}
+                            </span>
+                          </a>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 </div>
               </motion.div>
